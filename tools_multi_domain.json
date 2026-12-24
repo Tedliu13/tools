@@ -175,7 +175,7 @@
     "name": "【文字檔轉語音服務】",
     "description": "已開發網頁工具，歡迎同仁申請帳號使用，申請後請用Jandi跟子明說一聲，核准後即可使用。因為是CPU VM，所以速度不快，但可以保有隱私是最大強項。",
     "image": "images/text-to-speech.png",
-    "download": "",
+    "download": "https://breezyvoice.apps.ncdrcc.com/",
     "doc": "text-to-speech.pdf",
     "interface": [
       "其他"
